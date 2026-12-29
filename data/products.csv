@@ -1,0 +1,16 @@
+﻿product_id,product_name,category,unit_price
+1,Headphones,Electronics,77.64
+2,Charger,Electronics,254.46
+3,Keyboard,Electronics,225.9
+4,Mouse,Electronics,173.38
+5,Speaker,Electronics,151.6
+6,Kettle,Home,295.37
+7,Blender,Home,226.94
+8,Lamp,Home,368.46
+9,Fan,Home,313.5
+10,Iron,Home,248.97
+11,Notebook,Stationery,98.48
+12,Pen Set,Stationery,6.85
+13,Backpack,Stationery,83.94
+14,Calculator,Stationery,96.77
+15,Folder,Stationery,86.79
