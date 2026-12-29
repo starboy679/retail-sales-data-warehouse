@@ -82,6 +82,11 @@ Lines with a missing quantity have no sales amount, so they are not part of the 
 │   ├── customers.csv
 │   ├── products.csv
 │   └── sales.csv
+├── operations/
+│   ├── monthly sales.sql
+|   |── top 10 customers.sql
+│   ├── sales over cities.sql
+│   └── top 5 products.sql
 ├── bronze.sql
 ├── silver.sql
 ├── gold.sql
